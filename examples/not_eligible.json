@@ -1,0 +1,27 @@
+{
+  "candidate": {
+    "candidate_id": "candidate-002",
+    "skills": ["Python", "FastAPI", "PostgreSQL", "React", "Docker", "Kubernetes"],
+    "experience_months": 12,
+    "education_level": "BACHELORS",
+    "education_field": "Computer Science",
+    "preferred_locations": ["Bengaluru"],
+    "willing_to_relocate": false,
+    "work_mode_preference": "HYBRID",
+    "notice_period_days": 30,
+    "work_authorization": "AUTHORIZED"
+  },
+  "job": {
+    "job_id": "job-002",
+    "job_title": "Senior Backend Engineer",
+    "mandatory_skills": ["Python", "PostgreSQL"],
+    "optional_skills": ["Docker", "Kubernetes"],
+    "min_experience_months": 24,
+    "required_education_level": "BACHELORS",
+    "job_location": "Bengaluru",
+    "work_mode": "HYBRID",
+    "max_notice_period_days": 60,
+    "required_work_authorization": "AUTHORIZED"
+  },
+  "expected_decision": "NOT_ELIGIBLE"
+}

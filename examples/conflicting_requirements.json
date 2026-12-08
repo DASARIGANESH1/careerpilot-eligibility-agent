@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "candidate_id": "candidate-004",
+    "skills": ["Python"],
+    "experience_months": 36,
+    "education_level": "BACHELORS",
+    "preferred_locations": ["Bengaluru"],
+    "work_mode_preference": "HYBRID",
+    "notice_period_days": 30,
+    "work_authorization": "AUTHORIZED"
+  },
+  "job": {
+    "job_id": "job-004",
+    "job_title": "Engineer",
+    "mandatory_skills": ["Python"],
+    "min_experience_months": 36,
+    "max_experience_months": 12,
+    "required_education_level": "BACHELORS",
+    "job_location": "Bengaluru",
+    "work_mode": "HYBRID",
+    "max_notice_period_days": 60,
+    "required_work_authorization": "AUTHORIZED"
+  },
+  "expected_decision": "NEEDS_REVIEW"
+}
